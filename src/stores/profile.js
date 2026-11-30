@@ -2,7 +2,7 @@ import { defineStore } from 'pinia'
 
 export const useProfileStore = defineStore('profile', {
   state: () => ({
-    name: 'Tomasz Burzyński',
+    name: 'Futuristic Labs',
     role: 'role.value',
     location: 'home.value',
     bio: 'bio.value',

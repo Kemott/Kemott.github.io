@@ -1,10 +1,8 @@
 <script setup>
 import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { useProfileStore } from '../../stores/profile'
 
 const { t, locale } = useI18n()
-const profile = useProfileStore()
 const menuOpen = ref(false)
 
 function changeLanguage(language) {
@@ -16,11 +14,11 @@ function changeLanguage(language) {
 <template>
     <header class="site-header">
         <div class="container header-inner">
-            <router-link :to="{ name: 'home' }" class="brand">
-                <span class="brand-symbol">TB.</span>
+            <router-link :to="{ name: 'home' }" class="brand" aria-label="Futuristic Labs home">
+                <span class="brand-symbol">FL.</span>
                 <span class="brand-name">
-                    <strong>{{ profile.name }}</strong>
-                    <small>SOFTWARE & ENGINEERING</small>
+                    <strong>FUTURISTIC LABS</strong>
+                    <small>TECHNOLOGY & INNOVATION</small>
                 </span>
             </router-link>
 
@@ -38,8 +36,7 @@ function changeLanguage(language) {
             <nav id="main-navigation" class="main-navigation" :class="{ open: menuOpen }">
                 <a href="/#about" @click="menuOpen = false">{{ t('navbar.items.about') }}</a>
                 <router-link :to="{ name: 'portfolio' }" @click="menuOpen = false">{{ t('navbar.items.portfolio.label') }}</router-link>
-                <router-link :to="{ name: 'services' }" @click="menuOpen = false">{{ t('navbar.items.services.label') }}</router-link>
-                <router-link :to="{ name: 'cv' }" @click="menuOpen = false">{{ t('navbar.items.cv') }}</router-link>
+                <a href="/#capabilities" @click="menuOpen = false">{{ t('navbar.items.services.label') }}</a>
                 <router-link :to="{ name: 'contact' }" class="nav-contact" @click="menuOpen = false">{{ t('navbar.items.contact.label') }} <span>↗</span></router-link>
             </nav>
         </div>

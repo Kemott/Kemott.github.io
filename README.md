@@ -1,22 +1,45 @@
-# Osobista wizytówka
+# Futuristic Labs
 
-Prosty szkielet strony oparty na Vue 3, Vue Router, Pinia i Bootstrap 6 alpha.
+Technology & Innovation
 
-## Uruchomienie lokalne
+Public website for Futuristic Labs, built with Vue 3, Vue Router, Pinia, Vue I18n, Vite and Bootstrap.
 
-Wymagany jest Node.js 22 lub nowszy.
+## Local development
+
+Requirements: Node.js 22 or newer.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Edytuj dane wizytówki w `src/stores/profile.js`, a widok i style w `src/views/HomeView.vue` oraz `src/assets/main.css`.
+Create a production build:
 
-## Publikacja na GitHub Pages
+```sh
+npm run build
+npm run preview
+```
 
-Workflow `.github/workflows/deploy.yml` buduje stronę i publikuje ją po każdym pushu do gałęzi `main`. W ustawieniach repozytorium wybierz **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+## Project structure
 
-Adres bazowy Vite jest ustawiany automatycznie dla repozytorium projektu. Dla repozytorium `username.github.io` używany jest katalog główny.
+- `src/components/` – reusable interface components and homepage sections.
+- `src/locales/` – Polish and English translations.
+- `src/router/` – client-side routes.
+- `src/stores/` – profile and project data.
+- `src/assets/` – styles and project assets.
 
-Bootstrap 6 jest obecnie używany w wersji prerelease `6.0.0-alpha.2`.
+## Languages
+
+The site currently supports Polish (`pl`) and English (`en`). The visitor's saved preference is stored in local storage; otherwise the browser language is detected.
+
+## Deployment
+
+The GitHub Actions workflow in `.github/workflows/deploy.yml` builds and deploys the site to GitHub Pages after pushes to `main`.
+
+The Vite base path is derived from `GITHUB_REPOSITORY`. For the user site repository `Kemott.github.io`, the site is built at the root path.
+
+## Planned architecture
+
+The frontend remains a static Vue application on GitHub Pages. A Django backend will be introduced separately under `backend/` and deployed as an API service, with PostgreSQL as the database.
+
+The frontend and backend are intentionally kept separate. The future API will provide content such as published projects and, later, articles and other managed resources.

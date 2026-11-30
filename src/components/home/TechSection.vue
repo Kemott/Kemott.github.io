@@ -11,8 +11,8 @@
                 <div><h2>{{ t('home.technology.title') }}<br><span class="accent">{{ t('home.technology.accent') }}</span></h2><p>{{ t('home.technology.text') }}</p></div>
                 <div class="technology-groups">
                     <div class="technology-group"><span class="tech-category">BACKEND & LOGIC</span><div class="tech-list"><span>Python</span><span>Django</span><span>PHP</span><span>Laravel</span></div></div>
-                    <div class="technology-group"><span class="tech-category">FRONTEND</span><div class="tech-list"><span>JavaScript</span><span>Vue.js</span><span>HTML</span><span>CSS</span></div></div>
-                    <div class="technology-group"><span class="tech-category">DATA & INFRASTRUCTURE</span><div class="tech-list"><span>SQL</span><span>REST API</span><span>Git</span><span>Automation</span></div></div>
+                    <div class="technology-group"><span class="tech-category">APPLICATIONS</span><div class="tech-list"><span>JavaScript</span><span>Vue.js</span><span>REST API</span><span>Bootstrap</span></div></div>
+                    <div class="technology-group"><span class="tech-category">DATA & INFRASTRUCTURE</span><div class="tech-list"><span>PostgreSQL</span><span>SQL</span><span>Git</span><span>Automation</span></div></div>
                 </div>
             </div>
         </div>

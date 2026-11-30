@@ -1,57 +1,57 @@
 {
     "role": {
-        "label": "Current role: ",
-        "value": "Employee in the planning department at PGO S.A. Iron Foundry, Śrem branch"
+        "label": "Focus",
+        "value": "Technology, innovation and digital product development"
     },
     "home": {
-        "label": "Home",
-        "value": "Śrem, Greater Poland",
+        "label": "Futuristic Labs",
+        "value": "Technology & Innovation",
         "hero": {
-            "description": "I design and develop software that organizes processes, automates work, and turns data into concrete decisions.",
-            "projects": "View projects",
+            "description": "We design software, automate processes and develop digital products. We combine engineering, data analysis and a practical approach to solving real problems.",
+            "projects": "Explore our work",
             "contact": "Let's talk"
         },
-        "footer": { "location": "PL" },
+        "footer": { "location": "TECH / PL" },
         "intro": {
             "title": "Technology should",
-            "accent": "solve problems. Not create new ones.",
-            "textOne": "I believe in software with a clear purpose. Systems should simplify everyday work, remove repetitive tasks, and provide information when it is needed.",
-            "textTwo": "I combine programming, data analysis, and process thinking to design solutions tailored to real business needs.",
-            "link": "More about me"
+            "accent": "solve real problems.",
+            "textOne": "At Futuristic Labs, we believe great solutions start with understanding the problem. We build systems that simplify work, organize information and support better decisions.",
+            "textTwo": "We combine software engineering, automation, data analysis and process thinking. We develop solutions for business needs as well as independent technology products.",
+            "link": "Explore what we build"
         },
         "services": {
-            "title": "Areas of expertise",
-            "link": "All services",
+            "title": "What we do",
+            "link": "Explore our capabilities",
             "items": [
-                { "title": "Process automation", "text": "Removing repetitive tasks, integrating tools, and improving information flow.", "tagOne": "WORKFLOW", "tagTwo": "INTEGRATION" },
-                { "title": "Business applications", "text": "Custom web applications, management systems, and tools tailored to a company's operations.", "tagOne": "WEB APPS", "tagTwo": "ERP / CRM" },
-                { "title": "Data analysis", "text": "Processing, organizing, and visualizing data with tools that support decision-making.", "tagOne": "DATA", "tagTwo": "ANALYTICS" },
-                { "title": "Custom software", "text": "Designing and developing tools, digital products, and solutions for specific problems.", "tagOne": "PRODUCTS", "tagTwo": "SOFTWARE" }
+                { "title": "Software", "text": "Web applications, business systems and tools designed for real-world use cases.", "tagOne": "SOFTWARE", "tagTwo": "WEB APPS" },
+                { "title": "Automation", "text": "Process improvement, system integration and the elimination of repetitive work.", "tagOne": "WORKFLOW", "tagTwo": "INTEGRATION" },
+                { "title": "Data & analytics", "text": "Data processing, analytical tools and solutions that support better decisions.", "tagOne": "DATA", "tagTwo": "ANALYTICS" },
+                { "title": "Independent products", "text": "Identifying meaningful problems and turning ideas into useful digital products.", "tagOne": "PRODUCTS", "tagTwo": "R&D" }
             ]
         },
         "projects": {
-            "title": "Selected projects",
-            "link": "Full portfolio",
-            "view": "View project",
-            "business": { "title": "Process management system", "text": "An application supporting work organization, data management, and process planning." },
-            "data": { "title": "Analytics tools", "text": "Solutions for aggregating data, automatically processing information, and supporting decisions." }
+            "title": "Projects & experiments",
+            "link": "All projects",
+            "view": "Explore project",
+            "business": { "title": "Business systems", "text": "Concepts and solutions supporting work organization, information management and process planning." },
+            "data": { "title": "Analytics tools", "text": "Experiments in data processing, automated analysis and decision support." }
         },
         "process": {
             "title": "From a problem",
-            "accent": "to a working system",
+            "accent": "to a useful solution",
             "items": [
-                { "title": "Analysis", "text": "Understanding the problem, user needs, and existing processes." },
-                { "title": "Design", "text": "Creating the concept, architecture, and scope of the solution." },
-                { "title": "Implementation", "text": "Building, integrating, and testing the designed software." },
-                { "title": "Growth", "text": "Maintaining, optimizing, and adapting the solution to changing needs." }
+                { "title": "Understand", "text": "We explore the problem, users, constraints and business context." },
+                { "title": "Design", "text": "We shape the approach, architecture and scope of the solution." },
+                { "title": "Build", "text": "We develop, integrate and test the software." },
+                { "title": "Improve", "text": "We refine the solution using evidence and real-world needs." }
             ]
         },
-        "technology": { "title": "Technology is", "accent": "a tool.", "text": "I choose technology for the problem, not a problem for the technology." },
-        "contact": { "title": "Have a problem?", "accent": "Let's design a solution.", "text": "Let's talk about processes that can be improved, data that can be useful, and software that can make a difference.", "link": "Get in touch" }
+        "technology": { "title": "Technology is", "accent": "a tool.", "text": "We choose technology to fit the problem, not the other way around." },
+        "contact": { "title": "Have an idea or a problem?", "accent": "Let's build something useful.", "text": "Let's talk about software, automation and products that can improve the way people work or create new opportunities.", "link": "Get in touch" }
     },
     "bio": {
-        "label": "Biography",
-        "value": "By education, I am an IT specialist; by profession—well, wherever life takes me :) But in every job, I leverage my IT knowledge, and I do so with passion."
+        "label": "About Futuristic Labs",
+        "value": "Futuristic Labs is a technology initiative focused on software, automation and the development of independent digital products."
     },
     "navbar": {
         "language": {
@@ -60,13 +60,13 @@
             "english": "English"
         },
         "items": {
-            "about": "About",
-            "cv": "Experience",
+            "about": "About us",
+            "cv": "Our approach",
             "portfolio": {
-                "label": "Portfolio"
+                "label": "Projects"
             },
             "services": {
-                "label": "How can I help you?"
+                "label": "Capabilities"
             },
             "contact": {
                 "label": "Contact"
