@@ -4,7 +4,7 @@ defineProps({ type: { type: String, required: true }, title: { type: String, req
 <template>
   <div class="project-visual" :class="`project-visual--${type}`" role="img" :aria-label="title">
     <div class="visual-app-window">
-      <div class="visual-app-bar"><div class="visual-app-dots"><i></i><i></i><i></i></div><span>FUTURISTIC LABS / {{ type.toUpperCase() }}</span><span class="visual-app-indicator">● UI CONCEPT</span></div>
+      <div class="visual-app-bar"><div class="visual-app-dots"><i></i><i></i><i></i></div><span>FUTURISTIC LABS / {{ type.toUpperCase() }}</span><span class="visual-app-indicator">● SAMPLE DATA</span></div>
       <template v-if="type === 'planning'">
         <div class="planning-layout">
           <aside class="visual-sidebar"><b>WORKSPACE</b><span class="selected">Overview</span><span>Orders</span><span>Resources</span><span>Schedule</span><span>Reports</span></aside>
